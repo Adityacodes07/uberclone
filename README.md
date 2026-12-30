@@ -1,4 +1,10 @@
-# User Registration Endpoint (/users/register)
+# Ride Booking API Notes
+
+This repository contains API documentation for a ride-booking application prototype. The current public repository is documentation-only; the implementation files referenced below are not included.
+
+---
+
+## User Registration Endpoint (/users/register)
 
 ## Overview ✅
 Registers a new user and returns an authentication token and the created user object.
